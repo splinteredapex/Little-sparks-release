@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "2.0.12",
+  "versionCode": 116,
+  "versionName": "2.0.16",
   "apk": "https://raw.githubusercontent.com/splinteredapex/Little-sparks-release/main/LittleSparks.apk",
-  "notes": "New native app: faster, smoother, works offline. All games included."
+  "notes": "Fewer permissions: the app no longer asks to install apps. Updates now open in the browser."
 }
