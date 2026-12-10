@@ -1,6 +1,6 @@
 {
-  "versionCode": 118,
-  "versionName": "2.0.18",
+  "versionCode": 126,
+  "versionName": "2.0.26",
   "apk": "https://raw.githubusercontent.com/splinteredapex/Little-sparks-release/main/LittleSparks.apk",
-  "notes": "Today's games: smash the ice to find 4 new games each day. Difficulty slider always at the top. Easier mirror puzzle. Christmas jigsaw without the picture guide. Road race: stars add time, and the road speeds up."
+  "notes": "Today's four games now fill the home screen and are the games for the day, plus the Christmas jigsaw. After the ice breaks, games wait 5 seconds before they open. App updates are now at the top of Grown-ups."
 }
