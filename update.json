@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "2.0.16",
+  "versionCode": 118,
+  "versionName": "2.0.18",
   "apk": "https://raw.githubusercontent.com/splinteredapex/Little-sparks-release/main/LittleSparks.apk",
-  "notes": "Fewer permissions: the app no longer asks to install apps. Updates now open in the browser."
+  "notes": "Today's games: smash the ice to find 4 new games each day. Difficulty slider always at the top. Easier mirror puzzle. Christmas jigsaw without the picture guide. Road race: stars add time, and the road speeds up."
 }
