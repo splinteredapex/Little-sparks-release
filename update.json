@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "versionName": "2.0.26",
+  "versionCode": 128,
+  "versionName": "2.0.28",
   "apk": "https://raw.githubusercontent.com/splinteredapex/Little-sparks-release/main/LittleSparks.apk",
-  "notes": "Today's four games now fill the home screen and are the games for the day, plus the Christmas jigsaw. After the ice breaks, games wait 5 seconds before they open. App updates are now at the top of Grown-ups."
+  "notes": "Finish today's games and the Christmas jigsaw to earn a Bonus Game: pick any game you like. The top bar now sits below the phone's status bar."
 }
