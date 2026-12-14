@@ -1,6 +1,6 @@
 {
-  "versionCode": 128,
-  "versionName": "2.0.28",
+  "versionCode": 132,
+  "versionName": "2.0.32",
   "apk": "https://raw.githubusercontent.com/splinteredapex/Little-sparks-release/main/LittleSparks.apk",
-  "notes": "Finish today's games and the Christmas jigsaw to earn a Bonus Game: pick any game you like. The top bar now sits below the phone's status bar."
+  "notes": "Games that have had their goes for today are greyed out. Balloons: no points lost while a new colour is being announced."
 }
