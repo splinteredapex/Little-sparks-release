@@ -1,6 +1,6 @@
 {
-  "versionCode": 138,
-  "versionName": "2.0.38",
+  "versionCode": 140,
+  "versionName": "2.0.40",
   "apk": "https://raw.githubusercontent.com/splinteredapex/Little-sparks-release/main/LittleSparks.apk",
-  "notes": "Fixed: the difficulty bar at the top now moves when you slide or tap it."
+  "notes": "Fixed: the difficulty knob now follows your finger. Counting pictures shrink to fit the screen, so they never overlap."
 }
