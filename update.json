@@ -1,6 +1,6 @@
 {
-  "versionCode": 136,
-  "versionName": "2.0.36",
+  "versionCode": 138,
+  "versionName": "2.0.38",
   "apk": "https://raw.githubusercontent.com/splinteredapex/Little-sparks-release/main/LittleSparks.apk",
-  "notes": "New game: Animal houses, a clue puzzle. A wrong answer now shows the right one and explains it, instead of letting her guess again. Grown-ups is now a small cog that unlocks with your fingerprint, face or PIN, and the difficulty bar has room again."
+  "notes": "Fixed: the difficulty bar at the top now moves when you slide or tap it."
 }
