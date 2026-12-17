@@ -1,6 +1,6 @@
 {
-  "versionCode": 140,
-  "versionName": "2.0.40",
+  "versionCode": 142,
+  "versionName": "2.0.42",
   "apk": "https://raw.githubusercontent.com/splinteredapex/Little-sparks-release/main/LittleSparks.apk",
-  "notes": "Fixed: the difficulty knob now follows your finger. Counting pictures shrink to fit the screen, so they never overlap."
+  "notes": "All the games are back on the home screen, grouped into their four kinds. The ice and today's games are gone. Each game can be played twice a day, and the daily time limit still applies."
 }
