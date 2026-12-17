@@ -1,6 +1,6 @@
 {
-  "versionCode": 142,
-  "versionName": "2.0.42",
+  "versionCode": 144,
+  "versionName": "2.0.44",
   "apk": "https://raw.githubusercontent.com/splinteredapex/Little-sparks-release/main/LittleSparks.apk",
-  "notes": "All the games are back on the home screen, grouped into their four kinds. The ice and today's games are gone. Each game can be played twice a day, and the daily time limit still applies."
+  "notes": "Two new games: Rhyme time (Words) and Toy shop (Numbers & shapes)."
 }
